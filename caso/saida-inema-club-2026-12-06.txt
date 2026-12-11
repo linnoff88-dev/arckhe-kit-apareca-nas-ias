@@ -1,9 +1,9 @@
-confere.sh — Kit Apareça no Google e no ChatGPT (INEMA)
+confere.sh — Kit Apareça no Google e no ChatGPT (ARCKHÉ AI)
 Data: 06/12/2026 23:41 -03
 
-🌐 Site: https://inema.club
-  ✅ robots.txt existe (https://inema.club/robots.txt)
-  ✅ sitemap válido: https://www.inema.club/sitemap.xml (99 endereço(s) listados)
+🌐 Site: https://linnoff88-dev.github.io/arckhe-kit-apareca-nas-ias
+  ✅ robots.txt existe (https://arckhe/robots.txt)
+  ✅ sitemap válido: https://linnoff88-dev.github.io/arckhe-kit-apareca-nas-ias/sitemap.xml (99 endereço(s) listados)
   — Robôs de busca e de leitura a pedido (bloquear = sumir das respostas):
   ✅ Googlebot liberado em / (regra própria)
   ✅ Bingbot liberado em / (regra própria)
@@ -24,22 +24,22 @@ Data: 06/12/2026 23:41 -03
      (é só indício: o robô de verdade vem de IPs próprios, e a CDN pode tratá-lo diferente)
   ℹ️  llms.txt existe (opcional: é uma proposta, não um padrão oficial; nenhuma IA promete ler)
 
-📄 Página: https://inema.club
+📄 Página: https://linnoff88-dev.github.io/arckhe-kit-apareca-nas-ias
   ✅ responde 200 (text/html; charset=utf-8)
-  ✅ title (56 caracteres): "Aprender Inteligência Artificial na prática | INEMA.club"
+  ✅ title (56 caracteres): "Aprender Inteligência Artificial na prática | ARCKHÉ AI"
   ✅ meta description (134 caracteres): "Plataforma brasileira de formação prática em inteligência artificial, agentes e automação, com cursos, projetos, trilhas e comunidade."
   ✅ sem noindex na página
-  ✅ um H1 só: "INEMA.CLUB Portal INEMA"
-  ✅ canonical: https://www.inema.club/
+  ✅ um H1 só: "ARCKHÉ AI Portal ARCKHÉ AI"
+  ✅ canonical: https://linnoff88-dev.github.io/arckhe-kit-apareca-nas-ias/
   ✅ JSON-LD: 2 bloco(s); tipos: EducationalOrganization, PostalAddress, Country, WebPage, Organization, OfferCatalog, Person, WebSite
 
-📄 Página: https://www.inema.club/nossa-historia/
+📄 Página: https://linnoff88-dev.github.io/arckhe-kit-apareca-nas-ias/nossa-historia/
   ✅ responde 200 (text/html; charset=utf-8)
-  ✅ title (79 caracteres; acima de ~65 pode ser cortado): "Nossa história: 30 anos ensinando tecnologia de graça — INEMA.CLUB | INEMA.club"
-  ✅ meta description (239 caracteres; acima de ~160 pode ser cortada): "De 1990 ao INEMA.CLUB: redes de computadores no interior do RS, palestras gratuitas em escolas desde 1998, o Road Show pelo estado, o portal INEMA de aventuras …"
+  ✅ title (79 caracteres; acima de ~65 pode ser cortado): "Nossa história: 30 anos ensinando tecnologia de graça — ARCKHÉ AI | ARCKHÉ AI"
+  ✅ meta description (239 caracteres; acima de ~160 pode ser cortada): "De 1990 ao ARCKHÉ AI: redes de computadores no interior do RS, palestras gratuitas em escolas desde 1998, o Road Show pelo estado, o portal ARCKHÉ AI de aventuras …"
   ✅ sem noindex na página
   ✅ um H1 só: "Nossa história: 30 anos ensinando tecnologia de graça"
-  ✅ canonical: https://www.inema.club/nossa-historia/
+  ✅ canonical: https://linnoff88-dev.github.io/arckhe-kit-apareca-nas-ias/nossa-historia/
   ✅ JSON-LD: 2 bloco(s); tipos: EducationalOrganization, PostalAddress, Country, WebPage, Organization, OfferCatalog, Person, Article
 
 Resumo: ✅ 24 · ❌ 0 · ℹ️  7 (informativo)

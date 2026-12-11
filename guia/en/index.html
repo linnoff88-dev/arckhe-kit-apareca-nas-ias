@@ -1,20 +1,21 @@
 <!DOCTYPE html>
 <!--
   Guide (EN) for the "Show Up on Google and ChatGPT Kit". Versions: en/ and es/.
-  Numbers: only those from the real case in caso-inema-club.md (measured on Dec 6, 2026, 23:41).
+  Numbers: only those from the real case in caso-arckhe-club.md (measured on Dec 6, 2026, 23:41).
 -->
 <html lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Show up on Google and ChatGPT — free INEMA kit</title>
-<meta name="description" content="Free INEMA kit to make your site easy to find on Google and easy to read for ChatGPT, Gemini, Perplexity and Claude. A 15-item checklist, ready-made templates and a script that checks your site and marks ✅ or ❌.">
-<meta property="og:title" content="Show up on Google and ChatGPT — free INEMA kit">
-<meta property="og:description" content="Customers ask AI. Can AI read your site? The kit checks and shows you. Free at inema.club, right on the web.">
-<meta property="og:image" content="https://inematds.github.io/kit-apareca-nas-ias/guia/assets/banner-en.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/kit-apareca-nas-ias/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/kit-apareca-nas-ias/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/kit-apareca-nas-ias/guia/es/">
+<title>Show up on Google and ChatGPT — free ARCKHÉ AI kit</title>
+<meta name="description" content="Free ARCKHÉ AI kit to make your site easy to find on Google and easy to read for ChatGPT, Gemini, Perplexity and Claude. A 15-item checklist, ready-made templates and a script that checks your site and marks ✅ or ❌.">
+<meta property="og:title" content="Show up on Google and ChatGPT — free ARCKHÉ AI kit">
+<meta property="og:description" content="Customers ask AI. Can AI read your site? The kit checks and shows you. Free at arckhe, right on the web.">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-kit-apareca-nas-ias/guia/assets/banner-en.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-kit-apareca-nas-ias/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-kit-apareca-nas-ias/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-kit-apareca-nas-ias/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -22,20 +23,20 @@
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
     --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206;
-    --amb:#FACC15; --amb-t:#FACC15;
-    --link:#FACC15; --foco:#FACC15;
-    --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
+    --fill:#6C67BD; --tinta:#0a0a14;
+    --amb:#6C67BD; --amb-t:#6C67BD;
+    --link:#6C67BD; --foco:#6C67BD;
+    --dica:#16161e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1; --azul:#3B9EFF;
     --ok:#4ade80; --bad:#F0918A;
     color-scheme:dark;
   }
   body.light{
     --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb:#a16207; --amb-t:#1a1a22; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --amb:#6C67BD; --amb-t:#1a1a22; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309; --azul:#0b63c4;
     --ok:#15803d; --bad:#A83426;
     color-scheme:light;
   }
@@ -46,7 +47,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
@@ -59,7 +60,7 @@
   .topo .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;min-height:48px}
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
   .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
   .lang{display:inline-flex;gap:2px}
@@ -72,11 +73,11 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .forte{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(1.05rem,1.9vw,1.3rem)/1.1 Sora,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.05rem,1.45vw,1.17rem);line-height:1.55;margin-top:18px;max-width:34em}
   .cta{display:flex;flex-wrap:wrap;gap:12px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -229,7 +230,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -261,9 +262,7 @@
 
 <div class="topo"><div class="wrap">
   <span class="marca">
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-kit-apareca-nas-ias" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <nav class="menu" aria-label="Sections">
     <a href="#kit">The kit</a><a href="#importantes">Questions</a><a href="#comecar">In practice</a><a href="#video">Video</a><a href="#prova">Measured</a><a href="#relacionados">Courses</a>
@@ -294,7 +293,7 @@
     <ul class="fatos">
       <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Free and open. No coding: a 15-item checklist and ready-made templates.</span></li>
       <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Works for sites on WordPress, Wix, Shopify, Hostinger or any other you can edit.</span></li>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Measured on inema.club on Dec 6, 2026: ✅ 24 · ❌ 0.</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Measured on arckhe on Dec 6, 2026: ✅ 24 · ❌ 0.</span></li>
     </ul>
   </div>
   <figure class="f1"><img src="../assets/hero.jpg" alt="A lit shop window being found by a search magnifying glass and by AI chat bubbles" width="1100" height="733"></figure>
@@ -305,7 +304,7 @@
 <!-- ========== EM UMA FRASE ========== -->
 <section id="resumo"><div class="wrap"><div class="col">
   <p class="kicker">In one sentence</p>
-  <p class="frase"><strong>You want your site to show up when someone searches on Google or asks ChatGPT, Gemini, Perplexity or Claude.</strong> This free INEMA kit removes the obstacles that stop these bots from getting in, reading and understanding who you are. It has three parts:</p>
+  <p class="frase"><strong>You want your site to show up when someone searches on Google or asks ChatGPT, Gemini, Perplexity or Claude.</strong> This free ARCKHÉ AI kit removes the obstacles that stop these bots from getting in, reading and understanding who you are. It has three parts:</p>
   <ul class="tres-j">
     <li><b>the checklist</b>: 15 items, each with "how to check" and "how to fix";</li>
     <li><b>the checking script</b>: looks at your site on its own and marks ✅ or ❌ on 10 of those items;</li>
@@ -543,7 +542,7 @@
       <button class="btn" id="copiar" type="button">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span id="copiarTxt">Copy the request</span></button>
     </div>
-<pre id="pedidoTxt">Read the repository https://github.com/inematds/kit-apareca-nas-ias (the README, checklist.md and the script ferramentas/confere.sh). Run the script on my site https://seusite.com.br and explain each ❌ to me in plain language, telling me where to change things in my site builder. Then go through items 11 to 15 of the checklist with me, which the script can't see. Don't change anything on my site before I say yes. Once I say yes: prepare my robots.txt from the kit's template, build the JSON-LD cards that fit my business using only the real details I give you, and use the FAQ prompt with me. At the end, run the script again and fill in the before-and-after spreadsheet.</pre>
+<pre id="pedidoTxt">Read the repository https://github.com/linnoff88-dev/arckhe-kit-apareca-nas-ias (the README, checklist.md and the script ferramentas/confere.sh). Run the script on my site https://seusite.com.br and explain each ❌ to me in plain language, telling me where to change things in my site builder. Then go through items 11 to 15 of the checklist with me, which the script can't see. Don't change anything on my site before I say yes. Once I say yes: prepare my robots.txt from the kit's template, build the JSON-LD cards that fit my business using only the real details I give you, and use the FAQ prompt with me. At the end, run the script again and fill in the before-and-after spreadsheet.</pre>
   </div>
   <span class="vh" id="aviso" role="status" aria-live="polite"></span>
 
@@ -556,8 +555,8 @@
 
   <div class="cartoes3">
     <div class="bloco"><h3>Just want to check, without installing anything?</h3><p class="mut">There's no online version. You can check the checklist items by hand in the browser: open seusite.com.br/robots.txt, view the page source (Ctrl+U) and look for the title.</p></div>
-    <div class="bloco"><h3>Where do I download it?</h3><p class="mut">There's no installer: it's a folder with texts, templates and the script. It's in the repository <a href="https://github.com/inematds/kit-apareca-nas-ias" target="_blank" rel="noopener">github.com/inematds/kit-apareca-nas-ias</a>.</p></div>
-    <div class="bloco"><h3>Is it technical?</h3><p class="mut">The step-by-step with every command, what the script needs and the full process are in the <a href="https://github.com/inematds/kit-apareca-nas-ias/blob/main/README.en.md" target="_blank" rel="noopener">README</a>.</p></div>
+    <div class="bloco"><h3>Where do I download it?</h3><p class="mut">There's no installer: it's a folder with texts, templates and the script. It's in the repository <a href="https://github.com/linnoff88-dev/arckhe-kit-apareca-nas-ias" target="_blank" rel="noopener">github.com/linnoff88-dev/arckhe-kit-apareca-nas-ias</a>.</p></div>
+    <div class="bloco"><h3>Is it technical?</h3><p class="mut">The step-by-step with every command, what the script needs and the full process are in the <a href="https://github.com/linnoff88-dev/arckhe-kit-apareca-nas-ias/blob/main/README.en.md" target="_blank" rel="noopener">README</a>.</p></div>
   </div>
 </div></div></section>
 
@@ -571,8 +570,8 @@
 <!-- ========== MEDIDO ========== -->
 <section id="prova"><div class="wrap">
   <p class="kicker">Measured</p>
-  <h2>The real case: the script run on inema.club</h2>
-  <p class="sub">Measured on Dec 6, 2026, 23:41 (Brasília time), with the kit's own script, without changing anything on the site first. Two pages: the <a href="https://inema.club" target="_blank" rel="noopener">home page</a> and <a href="https://www.inema.club/nossa-historia/" target="_blank" rel="noopener">"Our story"</a>.</p>
+  <h2>The real case: the script run on arckhe</h2>
+  <p class="sub">Measured on Dec 6, 2026, 23:41 (Brasília time), with the kit's own script, without changing anything on the site first. Two pages: the <a href="https://linnoff88-dev.github.io/arckhe-kit-apareca-nas-ias" target="_blank" rel="noopener">home page</a> and <a href="https://linnoff88-dev.github.io/arckhe-kit-apareca-nas-ias/nossa-historia/" target="_blank" rel="noopener">"Our story"</a>.</p>
   <div class="numeros">
     <div class="numero"><b>✅ 24</b><span>items passed: 10 for the site, 7 for the home page and 7 for the "Our story" page.</span></div>
     <div class="numero"><b>❌ 0</b><span>no checkable item failed.</span></div>
@@ -580,9 +579,9 @@
   </div>
   <ul class="medido-lista mut">
     <li>Two warnings on the "Our story" page: a title with 79 characters (above ~65 it may get cut off) and a description with 239 (above ~160 it may get cut off). They passed, with a warning.</li>
-    <li>This is the "before" measurement. The case says nothing about Search Console, speed, the "About" page, FAQ or internal links, and it doesn't guarantee that inema.club will be cited by AIs: it only shows that the door is open and the page presents itself well.</li>
+    <li>This is the "before" measurement. The case says nothing about Search Console, speed, the "About" page, FAQ or internal links, and it doesn't guarantee that arckhe will be cited by AIs: it only shows that the door is open and the page presents itself well.</li>
   </ul>
-  <p class="sub">The full, unedited output is in the <a href="https://github.com/inematds/kit-apareca-nas-ias/blob/main/caso-inema-club.md" target="_blank" rel="noopener">inema.club case</a> (in Portuguese).</p>
+  <p class="sub">The full, unedited output is in the <a href="https://github.com/linnoff88-dev/arckhe-kit-apareca-nas-ias/blob/main/caso-arckhe-club.md" target="_blank" rel="noopener">arckhe case</a> (in Portuguese).</p>
 </div></section>
 
 <!-- ========== CURSOS E KITS RELACIONADOS ========== -->
@@ -590,14 +589,14 @@
   <p class="kicker">Related courses and kits</p>
   <h2>To go deeper, for free</h2>
   <div class="rel">
-    <a href="https://inematds.github.io/formacao-inemaseo-ias-v72/" target="_blank" rel="noopener"><span class="tipo">Course</span><b>Formação inemaSEO 4: nas IAs</b><span class="d">How to show up in AI answers (AEO and GEO).</span></a>
-    <a href="https://inematds.github.io/formacao-inemaseo-fundacao-v72/" target="_blank" rel="noopener"><span class="tipo">Course</span><b>inemaSEO fundação</b><span class="d">Door for bots, list of pages, Search Console and official address.</span></a>
-    <a href="https://inematds.github.io/inemaseo-pratica/videos/" target="_blank" rel="noopener"><span class="tipo">Videos</span><b>inemaSEO na prática</b><span class="d">The inemaSEO videos, put into practice.</span></a>
-    <a href="https://inematds.github.io/kit-quanto-cobrar/guia/" target="_blank" rel="noopener"><span class="tipo">Kit</span><b>Kit Quanto Cobrar</b><span class="d">Free INEMA kit.</span></a>
-    <a href="https://inematds.github.io/kit-prompt-fotografo/guia/" target="_blank" rel="noopener"><span class="tipo">Kit</span><b>Kit Prompt Fotógrafo</b><span class="d">Free INEMA kit.</span></a>
-    <a href="https://inematds.github.io/desafio-30-dias/guia/" target="_blank" rel="noopener"><span class="tipo">Kit</span><b>Desafio 30 Dias</b><span class="d">Free INEMA kit.</span></a>
-    <a href="https://inematds.github.io/kit-sem-aparecer/guia/" target="_blank" rel="noopener"><span class="tipo">Kit</span><b>Kit Sem Aparecer</b><span class="d">Free INEMA kit.</span></a>
-    <a href="https://inematds.github.io/atende-leads/guia/" target="_blank" rel="noopener"><span class="tipo">Kit</span><b>Atende Leads</b><span class="d">Free INEMA kit.</span></a>
+    <a href="https://linnoff88-dev.github.io/arckhe-kit-apareca-nas-ias/formacao-inemaseo-ias-v72/" target="_blank" rel="noopener"><span class="tipo">Course</span><b>Formação inemaSEO 4: nas IAs</b><span class="d">How to show up in AI answers (AEO and GEO).</span></a>
+    <a href="https://linnoff88-dev.github.io/arckhe-kit-apareca-nas-ias/formacao-inemaseo-fundacao-v72/" target="_blank" rel="noopener"><span class="tipo">Course</span><b>inemaSEO fundação</b><span class="d">Door for bots, list of pages, Search Console and official address.</span></a>
+    <a href="https://linnoff88-dev.github.io/arckhe-kit-apareca-nas-ias/inemaseo-pratica/videos/" target="_blank" rel="noopener"><span class="tipo">Videos</span><b>inemaSEO na prática</b><span class="d">The inemaSEO videos, put into practice.</span></a>
+    <a href="https://linnoff88-dev.github.io/arckhe-kit-apareca-nas-ias/guia/" target="_blank" rel="noopener"><span class="tipo">Kit</span><b>Kit Quanto Cobrar</b><span class="d">Free ARCKHÉ AI kit.</span></a>
+    <a href="https://linnoff88-dev.github.io/arckhe-kit-apareca-nas-ias/guia/" target="_blank" rel="noopener"><span class="tipo">Kit</span><b>Kit Prompt Fotógrafo</b><span class="d">Free ARCKHÉ AI kit.</span></a>
+    <a href="https://linnoff88-dev.github.io/arckhe-kit-apareca-nas-ias/guia/" target="_blank" rel="noopener"><span class="tipo">Kit</span><b>Desafio 30 Dias</b><span class="d">Free ARCKHÉ AI kit.</span></a>
+    <a href="https://linnoff88-dev.github.io/arckhe-kit-apareca-nas-ias/guia/" target="_blank" rel="noopener"><span class="tipo">Kit</span><b>Kit Sem Aparecer</b><span class="d">Free ARCKHÉ AI kit.</span></a>
+    <a href="https://linnoff88-dev.github.io/arckhe-kit-apareca-nas-ias/guia/" target="_blank" rel="noopener"><span class="tipo">Kit</span><b>Atende Leads</b><span class="d">Free ARCKHÉ AI kit.</span></a>
   </div>
 </div></section>
 
@@ -618,7 +617,7 @@
 <!-- ========== FECHO ========== -->
 <section class="fecho"><div class="wrap">
   <h2>What about your site: can AI read who you are?</h2>
-  <p>Check today with the kit, free at <a href="https://inema.club" target="_blank" rel="noopener">inema.club</a>, right on the web.</p>
+  <p>Check today with the kit, free at <a href="https://linnoff88-dev.github.io/arckhe-kit-apareca-nas-ias" target="_blank" rel="noopener">arckhe</a>, right on the web.</p>
   <div class="cta"><a class="btn" href="#comecar">Go to the request</a></div>
 </div></section>
 
@@ -626,9 +625,9 @@
 
 <footer><div class="wrap">
   <nav aria-label="Footer">
-    <span>Show up on Google and ChatGPT · INEMA kit</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/kit-apareca-nas-ias" target="_blank" rel="noopener">GitHub</a>
+    <span>Show up on Google and ChatGPT · ARCKHÉ AI kit</span>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-kit-apareca-nas-ias" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-kit-apareca-nas-ias" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Light theme</button>
 </div></footer>

@@ -63,4 +63,4 @@ pronto para colar na página, (C) o bloco JSON-LD.
 
 - Rode `bash ferramentas/confere.sh https://seusite.com.br/pagina-do-faq` e veja se aparece `FAQPage` na linha do JSON-LD.
 - Cole a página em validator.schema.org para conferir o bloco.
-- Guarde as 15 perguntas: elas viram a sua lista para testar, uma vez por mês, se as IAs citam o seu site. Como fazer isso sem API: aula [Medir citação sem API](https://inematds.github.io/formacao-inemaseo-ias-v72/aulas/bateria-de-perguntas/).
+- Guarde as 15 perguntas: elas viram a sua lista para testar, uma vez por mês, se as IAs citam o seu site. Como fazer isso sem API: aula [Medir citação sem API](https://linnoff88-dev.github.io/arckhe-kit-apareca-nas-ias/formacao-inemaseo-ias-v72/aulas/bateria-de-perguntas/).

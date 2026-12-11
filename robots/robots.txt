@@ -1,4 +1,4 @@
-# robots.txt modelo — Kit "Apareça no Google e no ChatGPT" (INEMA, inema.club, MIT)
+# robots.txt modelo — Kit "Apareça no Google e no ChatGPT" (ARCKHÉ AI, arckhe, MIT)
 #
 # O que é: o aviso na porta do site dizendo quais robôs podem entrar.
 # Onde fica: na raiz do site, em https://seusite.com.br/robots.txt

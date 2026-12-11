@@ -41,7 +41,7 @@ O H1 é o título principal escrito na página. Robôs usam para entender o assu
 O sitemap é a lista de todas as páginas do site, feita para os robôs.
 
 - **Como conferir:** abra `https://seusite.com.br/sitemap.xml`. Tem que aparecer uma lista de endereços, não uma página de erro.
-- **Como corrigir:** quase todo construtor de sites gera sozinho (no WordPress, plugins de SEO fazem isso). Acrescente a linha `Sitemap: https://seusite.com.br/sitemap.xml` no robots.txt. Aprofundar: aula [Sitemaps com data real e hreflang](https://inematds.github.io/formacao-inemaseo-fundacao-v72/aulas/sitemaps-hreflang/).
+- **Como corrigir:** quase todo construtor de sites gera sozinho (no WordPress, plugins de SEO fazem isso). Acrescente a linha `Sitemap: https://seusite.com.br/sitemap.xml` no robots.txt. Aprofundar: aula [Sitemaps com data real e hreflang](https://linnoff88-dev.github.io/arckhe-kit-apareca-nas-ias/formacao-inemaseo-fundacao-v72/aulas/sitemaps-hreflang/).
 
 ## 5. robots.txt existe e não fecha a porta ⚙️
 
@@ -61,26 +61,26 @@ Cada IA tem robôs com finalidades diferentes:
 | Treino de modelos futuros | GPTBot, ClaudeBot, Google-Extended | você fica fora do treino; em geral **não** some da busca |
 
 - **Como conferir:** o script mostra cada robô como liberado ou bloqueado.
-- **Como corrigir:** libere busca e leitura a pedido. Treino é **escolha sua de negócio**, não erro; anote o motivo num comentário no robots.txt. O Google-Extended é só uma palavra no robots.txt: ele não muda nada na Busca do Google. Aprofundar: aula [robots.txt por finalidade](https://inematds.github.io/formacao-inemaseo-fundacao-v72/aulas/robots-por-finalidade/).
+- **Como corrigir:** libere busca e leitura a pedido. Treino é **escolha sua de negócio**, não erro; anote o motivo num comentário no robots.txt. O Google-Extended é só uma palavra no robots.txt: ele não muda nada na Busca do Google. Aprofundar: aula [robots.txt por finalidade](https://linnoff88-dev.github.io/arckhe-kit-apareca-nas-ias/formacao-inemaseo-fundacao-v72/aulas/robots-por-finalidade/).
 
 ## 7. A CDN ou o firewall concordam com o robots.txt ⚙️ (indício)
 
 O robots.txt **pede**; quem **impõe** é a CDN ou o firewall (o serviço que fica na frente do site, como a Cloudflare). Ela pode barrar robôs de IA mesmo com o robots.txt liberando.
 
 - **Como conferir:** o script finge ser três robôs e mostra o código da resposta (200 é bom; 403 é sinal de bloqueio). É só indício. A conferência de verdade é no painel da sua CDN, na parte de "bots" ou "robôs de IA".
-- **Como corrigir:** no painel da CDN, deixe liberados os robôs de busca e de leitura a pedido. Aprofundar: aula [O Bing importa duas vezes; os robôs de IA no log](https://inematds.github.io/formacao-inemaseo-ias-v72/aulas/bing-e-robos-no-log/).
+- **Como corrigir:** no painel da CDN, deixe liberados os robôs de busca e de leitura a pedido. Aprofundar: aula [O Bing importa duas vezes; os robôs de IA no log](https://linnoff88-dev.github.io/arckhe-kit-apareca-nas-ias/formacao-inemaseo-ias-v72/aulas/bing-e-robos-no-log/).
 
 ## 8. Página não pede para ficar fora do Google (noindex) ⚙️
 
 - **Como conferir:** no código-fonte, procure `noindex`. Se aparecer numa página que você quer no Google, ela está pedindo para ficar de fora.
-- **Como corrigir:** desmarque "ocultar dos mecanismos de busca" ou "não indexar" na configuração da página (no WordPress também existe em Configurações → Leitura). Aprofundar: aula [Página rasa sai do índice](https://inematds.github.io/formacao-inemaseo-fundacao-v72/aulas/pagina-rasa/).
+- **Como corrigir:** desmarque "ocultar dos mecanismos de busca" ou "não indexar" na configuração da página (no WordPress também existe em Configurações → Leitura). Aprofundar: aula [Página rasa sai do índice](https://linnoff88-dev.github.io/arckhe-kit-apareca-nas-ias/formacao-inemaseo-fundacao-v72/aulas/pagina-rasa/).
 
 ## 9. Endereço oficial (canonical) ⚙️
 
 O canonical diz qual é o endereço oficial quando a mesma página abre por mais de um (com e sem `www`, por exemplo).
 
 - **Como conferir:** o script mostra o canonical. No código-fonte, procure `canonical`.
-- **Como corrigir:** escolha um só (com ou sem `www`) e faça o outro redirecionar. Aprofundar: aula [Um canônico só](https://inematds.github.io/formacao-inemaseo-fundacao-v72/aulas/canonico/).
+- **Como corrigir:** escolha um só (com ou sem `www`) e faça o outro redirecionar. Aprofundar: aula [Um canônico só](https://linnoff88-dev.github.io/arckhe-kit-apareca-nas-ias/formacao-inemaseo-fundacao-v72/aulas/canonico/).
 
 ## 10. Dados estruturados JSON-LD ⚙️
 
@@ -99,14 +99,14 @@ São um bloco escondido no código que diz, num formato que as máquinas leem, "
 As IAs precisam saber quem está por trás do site para confiar e para não confundir você com outro negócio de nome parecido.
 
 - **Como conferir:** existe uma página `/sobre` (ou "Quem somos") com nome completo, cidade, desde quando, o que faz, contato e links das redes oficiais?
-- **Como corrigir:** escreva essa página e ligue a ela o JSON-LD `Organization` ou `LocalBusiness` com o campo `sameAs` (links das suas redes). Aprofundar: aula [Colisão de nome e entidade desatualizada nas IAs](https://inematds.github.io/formacao-inemaseo-ias-v72/aulas/colisao-de-nome/).
+- **Como corrigir:** escreva essa página e ligue a ela o JSON-LD `Organization` ou `LocalBusiness` com o campo `sameAs` (links das suas redes). Aprofundar: aula [Colisão de nome e entidade desatualizada nas IAs](https://linnoff88-dev.github.io/arckhe-kit-apareca-nas-ias/formacao-inemaseo-ias-v72/aulas/colisao-de-nome/).
 
 ## 13. Google Search Console e Bing Webmaster Tools verificados
 
 São os painéis gratuitos onde o Google e o Bing mostram se o seu site está no índice e com quais buscas aparece. O Bing importa duas vezes: ele alimenta parte das buscas de assistentes de IA.
 
 - **Como conferir:** entre em search.google.com/search-console e em bing.com/webmasters. O seu site aparece como "verificado"? O sitemap foi enviado?
-- **Como corrigir:** adicione o site, verifique (o painel ensina o passo), envie o sitemap. No Bing dá para importar direto do Search Console. Aprofundar: aulas [Search Console e Bing Webmaster](https://inematds.github.io/formacao-inemaseo-fundacao-v72/aulas/search-console-bing/) e [Painéis oficiais](https://inematds.github.io/formacao-inemaseo-ias-v72/aulas/paineis-oficiais/).
+- **Como corrigir:** adicione o site, verifique (o painel ensina o passo), envie o sitemap. No Bing dá para importar direto do Search Console. Aprofundar: aulas [Search Console e Bing Webmaster](https://linnoff88-dev.github.io/arckhe-kit-apareca-nas-ias/formacao-inemaseo-fundacao-v72/aulas/search-console-bing/) e [Painéis oficiais](https://linnoff88-dev.github.io/arckhe-kit-apareca-nas-ias/formacao-inemaseo-ias-v72/aulas/paineis-oficiais/).
 
 ## 14. Velocidade
 
@@ -122,10 +122,10 @@ Página lenta perde gente e perde robô.
 - **Como conferir:** a partir da página inicial, você chega em qualquer página importante em até 3 cliques?
 - **Como corrigir:** ligue as páginas de serviço à página inicial, ao "Sobre" e entre si.
 
-**llms.txt (opcional) ⚙️:** é um arquivo de texto na raiz do site (`/llms.txt`) com um resumo do site para IAs. **É uma proposta, não um padrão oficial**: nenhuma das grandes IAs promete ler, e o guia do Google diz que não é preciso criar arquivos especiais para IA. É barato fazer; não espere milagre. O script mostra se existe, sem contar como falha. Aprofundar: aula [AEO e GEO sem mito](https://inematds.github.io/formacao-inemaseo-ias-v72/aulas/aeo-geo-sem-mito/).
+**llms.txt (opcional) ⚙️:** é um arquivo de texto na raiz do site (`/llms.txt`) com um resumo do site para IAs. **É uma proposta, não um padrão oficial**: nenhuma das grandes IAs promete ler, e o guia do Google diz que não é preciso criar arquivos especiais para IA. É barato fazer; não espere milagre. O script mostra se existe, sem contar como falha. Aprofundar: aula [AEO e GEO sem mito](https://linnoff88-dev.github.io/arckhe-kit-apareca-nas-ias/formacao-inemaseo-ias-v72/aulas/aeo-geo-sem-mito/).
 
 ---
 
 ## Depois: medir se as IAs citam
 
-Rode o script de novo, preencha o "depois" na planilha e, uma vez por mês, faça as mesmas perguntas às IAs e anote se o seu site aparece. Como fazer isso sem API: aula [Medir citação sem API: a bateria de perguntas congeladas](https://inematds.github.io/formacao-inemaseo-ias-v72/aulas/bateria-de-perguntas/).
+Rode o script de novo, preencha o "depois" na planilha e, uma vez por mês, faça as mesmas perguntas às IAs e anote se o seu site aparece. Como fazer isso sem API: aula [Medir citação sem API: a bateria de perguntas congeladas](https://linnoff88-dev.github.io/arckhe-kit-apareca-nas-ias/formacao-inemaseo-ias-v72/aulas/bateria-de-perguntas/).

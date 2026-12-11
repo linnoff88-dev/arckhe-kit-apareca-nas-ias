@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# confere.sh — Kit "Apareça no Google e no ChatGPT" (INEMA, inema.club, licença MIT)
+# confere.sh — Kit "Apareça no Google e no ChatGPT" (ARCKHÉ AI, arckhe, licença MIT)
 #
 # Confere de fora, sem login e sem API, o que dá para checar automaticamente num site:
 #   página: resposta HTTP, title, meta description, H1 único, noindex, canonical, JSON-LD (e os tipos)
@@ -26,7 +26,7 @@ if [[ $# -lt 1 || $1 == "-h" || $1 == "--help" ]]; then
 fi
 command -v curl >/dev/null || { echo "Precisa do curl instalado."; exit 2; }
 
-UA_NAVEGADOR="Mozilla/5.0 (compatible; confere-inema/1.0; +https://inema.club)"
+UA_NAVEGADOR="Mozilla/5.0 (compatible; confere-arckhe/1.0; +https://linnoff88-dev.github.io/arckhe-kit-apareca-nas-ias)"
 TMP=$(mktemp -d)
 trap 'rm -rf "$TMP"' EXIT
 
@@ -248,7 +248,7 @@ confere_site() {
 }
 
 # ---------------------------------- principal ----------------------------------
-echo "confere.sh — Kit Apareça no Google e no ChatGPT (INEMA)"
+echo "confere.sh — Kit Apareça no Google e no ChatGPT (ARCKHÉ AI)"
 echo "Data: $(date '+%d/%m/%Y %H:%M %Z')"
 
 primeira=1

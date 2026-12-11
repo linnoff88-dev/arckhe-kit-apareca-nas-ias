@@ -1,18 +1,18 @@
 # Kit Apareça no Google e no ChatGPT
 
-[![Kit Apareça no Google e no ChatGPT](guia/assets/banner-es.jpg)](https://inematds.github.io/kit-apareca-nas-ias/guia/es/)
+[![Kit Apareça no Google e no ChatGPT](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-kit-apareca-nas-ias/guia/es/)
 
-**Haz que tu sitio sea fácil de encontrar en Google y fácil de leer para ChatGPT, Gemini, Perplexity y Claude, sin ser programador.** Kit gratuito de INEMA, con checklist, plantillas listas y un script que revisa tu sitio por sí solo.
+**Haz que tu sitio sea fácil de encontrar en Google y fácil de leer para ChatGPT, Gemini, Perplexity y Claude, sin ser programador.** Kit gratuito de ARCKHÉ AI, con checklist, plantillas listas y un script que revisa tu sitio por sí solo.
 
 🎬 Video: https://www.youtube.com/watch?v=sadAWdoaq0Q
 
-📖 Guía: https://inematds.github.io/kit-apareca-nas-ias/guia/es/
+📖 Guía: https://linnoff88-dev.github.io/arckhe-kit-apareca-nas-ias/guia/es/
 
 [🇧🇷 Português](README.md) · [🇺🇸 English](README.en.md) · 🇪🇸 Español
 
 ## Qué es
 
-Un kit gratuito de INEMA para quien tiene un sitio web y quiere ser encontrado cuando alguien busca en Google o le pregunta a ChatGPT, a Gemini, a Perplexity o a Claude. Elimina los obstáculos que impiden que estos robots entren, lean y entiendan quién eres: un checklist de 15 puntos (cada uno con cómo verificarlo y cómo corregirlo), un script que verifica por sí solo 10 de esos puntos y marca ✅ o ❌, y plantillas listas para corregir. No necesitas programar; para ejecutar el script, basta con una computadora con Linux. El kit no garantiza que una IA te vaya a citar: son ellas las que deciden.
+Un kit gratuito de ARCKHÉ AI para quien tiene un sitio web y quiere ser encontrado cuando alguien busca en Google o le pregunta a ChatGPT, a Gemini, a Perplexity o a Claude. Elimina los obstáculos que impiden que estos robots entren, lean y entiendan quién eres: un checklist de 15 puntos (cada uno con cómo verificarlo y cómo corregirlo), un script que verifica por sí solo 10 de esos puntos y marca ✅ o ❌, y plantillas listas para corregir. No necesitas programar; para ejecutar el script, basta con una computadora con Linux. El kit no garantiza que una IA te vaya a citar: son ellas las que deciden.
 
 ## Para quién es
 
@@ -28,11 +28,11 @@ Para quien tiene un sitio web y quiere que lo encuentren: dueños de pequeños n
 | [`jsonld/`](jsonld/) | 6 plantillas de datos estructurados listas y válidas: Organization, LocalBusiness, FAQPage, Course, VideoObject, BreadcrumbList |
 | [`prompts/faq-perguntas-das-ias.md`](prompts/faq-perguntas-das-ias.md) | prompt para que ChatGPT o Claude enumere las preguntas que la gente hace a las IA sobre tu negocio y arme el FAQ + JSON-LD |
 | [`planilha/antes-depois.csv`](planilha/antes-depois.csv) | hoja de cálculo para anotar cada ítem antes y después |
-| [`caso-inema-club.md`](caso-inema-club.md) | el script ejecutado de verdad en inema.club, con la salida completa |
+| [`caso-arckhe-club.md`](caso-arckhe-club.md) | el script ejecutado de verdad en arckhe, con la salida completa |
 
 ## Cómo usarlo en 5 pasos
 
-1. **Descarga el kit.** Botón verde "Code" → "Download ZIP" en GitHub, o `git clone https://github.com/inematds/kit-apareca-nas-ias`.
+1. **Descarga el kit.** Botón verde "Code" → "Download ZIP" en GitHub, o `git clone https://github.com/linnoff88-dev/arckhe-kit-apareca-nas-ias`.
 2. **Revisa tu sitio.** En la terminal (probado en Linux; necesita bash 4 o más nuevo, curl y grep): `bash ferramentas/confere.sh https://seusite.com.br`. Anota el resultado en la columna "antes" de la hoja de cálculo.
 3. **Corrige lo que dio ❌.** Sigue el `checklist.md`: cada ítem indica dónde hacer el cambio. Usa el `robots/robots.txt` y las plantillas de la carpeta `jsonld/`.
 4. **Crea el FAQ.** Pega el prompt de `prompts/faq-perguntas-das-ias.md` en tu asistente de IA, con tus datos reales, y publica las preguntas y respuestas en el sitio.
@@ -44,7 +44,7 @@ Para quien tiene un sitio web y quiere que lo encuentren: dueños de pequeños n
 
 | # | Paso | Comando o dónde | Quién |
 |---|---|---|---|
-| 1 | Descargar el kit | `git clone https://github.com/inematds/kit-apareca-nas-ias` | 🧠 |
+| 1 | Descargar el kit | `git clone https://github.com/linnoff88-dev/arckhe-kit-apareca-nas-ias` | 🧠 |
 | 2 | Medir el "antes" | `bash ferramentas/confere.sh https://seusite.com.br` | ⚙️ |
 | 3 | Anotar el "antes" | `planilha/antes-depois.csv` | 🧠 |
 | 4 | Revisar los ítems que el script no ve (Search Console, Bing, velocidad, Acerca de, FAQ, enlaces) | `checklist.md` ítems 11 a 15 | 🧠 |
@@ -61,19 +61,19 @@ El kit quita los obstáculos: el robot puede entrar, leer y entender quién eres
 
 ## Cursos y kits relacionados
 
-Para profundizar, gratis, en INEMA:
+Para profundizar, gratis, en ARCKHÉ AI:
 
-- **Formação inemaSEO 4 — Nas IAs (AEO, GEO):** https://inematds.github.io/formacao-inemaseo-ias-v72/
-- **inemaSEO fundação** (robots, sitemap, Search Console, canónico): https://inematds.github.io/formacao-inemaseo-fundacao-v72/
-- **inemaSEO na prática (vídeos):** https://inematds.github.io/inemaseo-pratica/videos/
-- **Kit Quanto Cobrar:** https://inematds.github.io/kit-quanto-cobrar/guia/
-- **Kit Prompt Fotógrafo:** https://inematds.github.io/kit-prompt-fotografo/guia/
-- **Desafio 30 Dias:** https://inematds.github.io/desafio-30-dias/guia/
-- **Kit Sem Aparecer:** https://inematds.github.io/kit-sem-aparecer/guia/
-- **Atende Leads:** https://inematds.github.io/atende-leads/guia/
+- **Formação inemaSEO 4 — Nas IAs (AEO, GEO):** https://linnoff88-dev.github.io/arckhe-kit-apareca-nas-ias/formacao-inemaseo-ias-v72/
+- **inemaSEO fundação** (robots, sitemap, Search Console, canónico): https://linnoff88-dev.github.io/arckhe-kit-apareca-nas-ias/formacao-inemaseo-fundacao-v72/
+- **inemaSEO na prática (vídeos):** https://linnoff88-dev.github.io/arckhe-kit-apareca-nas-ias/inemaseo-pratica/videos/
+- **Kit Quanto Cobrar:** https://linnoff88-dev.github.io/arckhe-kit-apareca-nas-ias/guia/
+- **Kit Prompt Fotógrafo:** https://linnoff88-dev.github.io/arckhe-kit-apareca-nas-ias/guia/
+- **Desafio 30 Dias:** https://linnoff88-dev.github.io/arckhe-kit-apareca-nas-ias/guia/
+- **Kit Sem Aparecer:** https://linnoff88-dev.github.io/arckhe-kit-apareca-nas-ias/guia/
+- **Atende Leads:** https://linnoff88-dev.github.io/arckhe-kit-apareca-nas-ias/guia/
 
-Todo abierto y gratuito en [inema.club](https://inema.club).
+Todo abierto y gratuito en [arckhe](https://linnoff88-dev.github.io/arckhe-kit-apareca-nas-ias).
 
 ## Licencia
 
-MIT, © 2026 INEMA. Úsalo, adáptalo y compártelo libremente. Consulta [LICENSE](LICENSE).
+MIT, © 2026 ARCKHÉ AI. Úsalo, adáptalo y compártelo libremente. Consulta [LICENSE](LICENSE).

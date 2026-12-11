@@ -26,4 +26,4 @@ Os comentários (`<!-- ... -->`) ficam fora do bloco `<script>`, porque JSON nã
 - **FAQPage:** desde 07/05/2026 o Google não mostra mais o destaque de FAQ no resultado. O bloco continua válido; use só com perguntas reais e visíveis.
 - Um `LocalBusiness` já é um tipo de `Organization`: use um ou outro na mesma página, não os dois para a mesma empresa.
 
-Aprofundar: [inemaSEO 4 — Nas IAs](https://inematds.github.io/formacao-inemaseo-ias-v72/), aula [AEO e GEO sem mito](https://inematds.github.io/formacao-inemaseo-ias-v72/aulas/aeo-geo-sem-mito/).
+Aprofundar: [inemaSEO 4 — Nas IAs](https://linnoff88-dev.github.io/arckhe-kit-apareca-nas-ias/formacao-inemaseo-ias-v72/), aula [AEO e GEO sem mito](https://linnoff88-dev.github.io/arckhe-kit-apareca-nas-ias/formacao-inemaseo-ias-v72/aulas/aeo-geo-sem-mito/).
