@@ -63,9 +63,9 @@ O kit tira os obstáculos: o robô consegue entrar, ler e entender quem você é
 
 Para aprofundar, de graça, no ARCKHÉ AI:
 
-- **Formação inemaSEO 4 — Nas IAs (AEO, GEO):** https://linnoff88-dev.github.io/arckhe-kit-apareca-nas-ias/formacao-inemaseo-ias-v72/
-- **inemaSEO fundação** (robots, sitemap, Search Console, canônico): https://linnoff88-dev.github.io/arckhe-kit-apareca-nas-ias/formacao-inemaseo-fundacao-v72/
-- **inemaSEO na prática (vídeos):** https://linnoff88-dev.github.io/arckhe-kit-apareca-nas-ias/inemaseo-pratica/videos/
+- **Formação ARCKHÉ SEO 4 — Nas IAs (AEO, GEO):** https://linnoff88-dev.github.io/arckhe-kit-apareca-nas-ias/formacao-arckhe-seo-ias-v72/
+- **ARCKHÉ SEO fundação** (robots, sitemap, Search Console, canônico): https://linnoff88-dev.github.io/arckhe-kit-apareca-nas-ias/formacao-arckhe-seo-fundacao-v72/
+- **ARCKHÉ SEO na prática (vídeos):** https://linnoff88-dev.github.io/arckhe-kit-apareca-nas-ias/arckhe-seo-pratica/videos/
 - **Kit Quanto Cobrar:** https://linnoff88-dev.github.io/arckhe-kit-apareca-nas-ias/guia/
 - **Kit Prompt Fotógrafo:** https://linnoff88-dev.github.io/arckhe-kit-apareca-nas-ias/guia/
 - **Desafio 30 Dias:** https://linnoff88-dev.github.io/arckhe-kit-apareca-nas-ias/guia/
